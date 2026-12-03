@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel — Android Game Hub & Launcher",
+  "description": "Playnite-inspired unified Android game library and emulator launcher prototype with custom cover art, Android intent builder, and local IndexedDB persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
